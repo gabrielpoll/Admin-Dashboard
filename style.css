@@ -108,4 +108,19 @@ main {
 }
 
 
+.dashboard {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+}
 
+.dashboard-text {
+    font-size: 2.6rem;
+    color: white;
+}
+
+.dashboard-icon {
+    height: 5rem;
+    width: auto;
+    filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(0deg);
+}
