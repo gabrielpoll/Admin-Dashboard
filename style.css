@@ -6,6 +6,8 @@
 body, html {
     height: 100%;
     font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
 h1, p {
@@ -117,7 +119,7 @@ main {
 aside {
     display: grid;
     grid-template-rows: auto 1fr 1fr;
-    height: 100vh;
+    height: auto;
     gap: 3rem;
 }
 
