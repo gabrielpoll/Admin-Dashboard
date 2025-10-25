@@ -95,6 +95,7 @@ header {
 .user-profile-icon {
     width: 100px;
     height: 100px;
+    padding-bottom: 1rem;
 }
 
 .search-bar {
