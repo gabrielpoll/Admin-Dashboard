@@ -33,6 +33,7 @@ header {
     grid-template-rows: auto auto;
     justify-self: stretch;
     padding-right: 2rem;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.1);
 }
 
 .user-icon {
@@ -41,7 +42,7 @@ header {
 
 .user-info {
     display: grid;
-    grid-template-columns: 0fr 1fr;
+    grid-template-columns: auto auto;
     align-items: center;
     justify-self: center;
     gap: 1rem;
@@ -105,3 +106,6 @@ main {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
 }
+
+
+
